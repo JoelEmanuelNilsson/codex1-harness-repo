@@ -1,0 +1,13 @@
+{
+  "task_id": "2026-04-06-codex1-task-os-v1",
+  "phase": "planning",
+  "leader_session_id": "manual-bootstrap",
+  "active_workers": [],
+  "blocked_nodes": [],
+  "verification_pending": [],
+  "review_pending": [],
+  "notes": [
+    "Initial architecture package created manually while defining Codex1 harness v1."
+  ],
+  "last_event_offset": 0
+}
